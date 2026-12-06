@@ -1,7 +1,17 @@
-# Python Programs and Practice Notebooks
+# Python & PySpark Learning
 
-A set of Python learning exercises and small programs, with examples covering conditionals, spelling correction, mathematical formulas, and basic data structures and algorithms.
+My practice work from learning Python and Apache Spark, collected in one place. The finished, tested projects live in their own repositories (see my [GitHub profile](https://github.com/rahul21chavan)).
 
-Open the `.ipynb` notebooks in Jupyter or Google Colab. The standalone `problem1.py` can be run with Python 3. Check each notebook's cells for its specific inputs and learning goals.
+| Folder | What's inside |
+|---|---|
+| [`python-basics/`](python-basics/) | Notebooks on conditionals, maths formulas, spelling correction and basic data structures & algorithms |
+| [`python-mini-projects/`](python-mini-projects/) | Small beginner programs: tic-tac-toe, alarm clock, age calculator, number-to-words, PDF-to-speech |
+| [`pyspark-practice/`](pyspark-practice/) | Spark notebooks: SparkSession vs SparkContext, RDDs, DataFrame queries, grouping and aggregation |
 
-This repository is intended for practice. Contributions that improve explanations, add tests, or correct examples are welcome.
+Open the notebooks in Jupyter or Google Colab. The `.py` programs run with Python 3.
+
+These folders were previously the separate repositories `python-practice-programs`, `python-mini-projects` and `pyspark-practice`. The last two are archived and point here.
+
+## License
+
+[MIT](LICENSE)
